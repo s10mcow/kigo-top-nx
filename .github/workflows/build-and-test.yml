@@ -11,7 +11,8 @@ concurrency:
 
 jobs:
   build-and-test:
-    runs-on: [self-hosted, linux, ARM64, muchio-ci]
+    # Public repo: keep it off the Mac Mini, where anyone's pull request could run code.
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
